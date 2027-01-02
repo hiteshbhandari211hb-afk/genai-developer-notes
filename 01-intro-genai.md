@@ -51,3 +51,37 @@ flowchart TB
 ## Core Concepts
 - **Not a database:** It generally learns patterns as mathematical **weights/parameters** instead of copying stored records word for word.
 - **Synthetic data:** AI-generated artificial data that resembles real-world data (useful when real data is private or limited).
+
+
+## Supervised vs. Unsupervised Learning
+
+The core difference between these two ML types is whether the data has **labels** (tags such as a name, type, or number).
+
+```mermaid
+flowchart LR
+    subgraph SUP["Supervised Learning (Labeled Data)"]
+        S1["Input (x) + Labels"] --> S2["Model"]
+        S2 --> S3["Prediction"]
+        S3 --> S4["Compare with Actual<br/>(Error)"]
+        S4 -.->|"Optimization<br/>(reduce error)"| S2
+    end
+    subgraph UNSUP["Unsupervised Learning (Unlabeled Data)"]
+        U1["Raw Data (No Labels)"] --> U2["Model"]
+        U2 --> U3["Discover Natural Groups<br/>/ Clusters"]
+    end
+```
+
+### Supervised Learning
+- Trains on **labeled data** (data paired with a known tag, category, or number).
+- Learns from **past examples to predict future values**.
+- **Example:** Pizza restaurant history (*bill amount* + *pickup/delivery* + *past tip*) used to predict the **future tip amount** for a new order.
+
+### Unsupervised Learning
+- Works on **unlabeled data** (raw data with no tags).
+- Focuses on **discovery** — checking whether raw data naturally falls into **groups or clusters**.
+- **Example:** Grouping employees by *tenure* and *income* to spot clusters such as fast-track performers.
+
+### Error & Optimization (Supervised Learning)
+- **Error:** The gap between the model's **predicted value** and the **actual value**.
+- **Optimization:** Repeatedly adjusting the model to reduce this error until predictions sit close to actual values.
+- *Practical note:* During real ML workflows, error optimization happens on **training data**, while separate **test data** is used afterward to evaluate the model.

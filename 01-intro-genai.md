@@ -53,7 +53,7 @@ flowchart TB
 - **Synthetic data:** AI-generated artificial data that resembles real-world data (useful when real data is private or limited).
 
 
-## Supervised vs. Unsupervised Learning
+## 2. Supervised vs. Unsupervised Learning
 
 The core difference between these two ML types is whether the data has **labels** (tags such as a name, type, or number).
 

@@ -13,6 +13,20 @@
 3. Describe Generative AI model types
 4. Describe Generative AI applications
 
+```mermaid
+flowchart TB
+    subgraph AI["Artificial Intelligence (AI) — Broad Field"]
+        A1["Reason, learn & act autonomously"]
+        subgraph ML["Machine Learning (ML) — Subfield of AI"]
+            M1["Learns from data without explicit coding"]
+            subgraph DL["Deep Learning (DL) — Subfield of ML"]
+                D1["Multi-layer Neural Networks"]
+                GEN["Generative AI — Creates new content<br/>(Text, Images, Audio, Code, Synthetic Data)"]
+            end
+        end
+    end
+```
+
 ## Key Definitions
 
 ### Artificial Intelligence (AI)
